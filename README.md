@@ -125,8 +125,8 @@ Rules are stored dynamically in the kernel and managed through the rule file:
 ---
 
 ### Limitations
-Rule Capacity: The maximum number of rules is currently set internally to MAX_RULES 128.
-Manual Persistence: Rules added via sysfs are not automatically saved to /etc/usbguard.rules and must be manually updated in the file if persistence across reboots is required.
-Check Scope: Checks are currently limited to VID/PID, device class, and serial number.
+- Rule Capacity: The maximum number of rules is currently set internally to MAX_RULES 128.
+- Manual Persistence: Rules added via sysfs are not automatically saved to /etc/usbguard.rules and must be manually updated in the file if persistence across reboots is required.
+- Check Scope: Checks are currently limited to VID/PID, device class, and serial number.
 
 ---
